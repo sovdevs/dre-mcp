@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.dailyraceedge/racing",
+  "title": "Daily Race Edge",
+  "description": "AI race verdicts, past record and signals for British and Irish horse racing.",
+  "version": "1.0.0",
+  "websiteUrl": "https://dailyraceedge.com/mcp",
+  "repository": { "url": "https://github.com/sovdevs/dre-mcp", "source": "github" },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://dailyraceedge.com/mcp/api",
+      "headers": [
+        { "name": "Authorization", "description": "Bearer <key>. Keys are given to donors: see https://dailyraceedge.com/mcp", "isRequired": true, "isSecret": true }
+      ]
+    }
+  ]
+}
